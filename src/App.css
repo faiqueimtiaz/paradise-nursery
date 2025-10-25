@@ -1,0 +1,341 @@
+/* Full-page container */
+.landing-container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+  position: relative;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #fff;
+  text-align: center;
+}
+
+/* Dark overlay for readability */
+.landing-container .overlay {
+  background-color: rgba(0,0,0,0.45);
+  padding: 50px 30px;
+  border-radius: 20px;
+  max-width: 600px;
+}
+
+.landing-container h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+}
+
+.landing-container p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  line-height: 1.5;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+}
+
+/* Get Started button */
+.landing-container .btn {
+  display: inline-block;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  background-color: #4CAF50;
+  color: #fff;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.landing-container .btn:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+/* Body reset */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header h2 {
+  margin: 0;
+  color: #4CAF50;
+  cursor: pointer;
+}
+
+.header p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.header a[href="/cart"] {
+  position: relative;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: #4CAF50;
+}
+
+.header a[href="/cart"]::after {
+  content: attr(data-count);
+  position: absolute;
+  top: -8px;
+  right: -12px;
+  background-color: #ff5252;
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* Section headers */
+h2 {
+  margin-left: 40px;
+  color: #4CAF50;
+  font-size: 1.8rem;
+}
+
+/* Product grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 20px 40px 40px 40px;
+}
+
+/* Plant card */
+.plant-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.plant-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.plant-card img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.plant-card h3 {
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.plant-card p {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 5px 0 10px;
+}
+
+.plant-card button {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.plant-card button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.plant-card button:hover:not(:disabled) {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+/* Body reset */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+}
+
+/* Header reuse from product page */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header h2 {
+  margin: 0;
+  color: #4CAF50;
+  cursor: pointer;
+}
+
+.header p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.header a[href="/cart"] {
+  position: relative;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: #4CAF50;
+}
+
+/* Section title */
+h2 {
+  margin: 30px 40px 20px 40px;
+  color: #4CAF50;
+  font-size: 1.8rem;
+}
+
+/* Cart items container */
+.cart-item {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin: 0 40px 20px 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  flex-wrap: wrap;
+}
+
+.cart-item img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-right: 20px;
+}
+
+.cart-item h3 {
+  flex: 1;
+  margin: 0 10px 0 0;
+  color: #333;
+}
+
+.cart-item p {
+  margin: 5px 10px;
+  color: #555;
+}
+
+/* Quantity controls */
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  margin: 5px 10px;
+}
+
+.quantity-controls button {
+  padding: 5px 12px;
+  margin: 0 5px;
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.quantity-controls button:hover {
+  background-color: #45a049;
+}
+
+.quantity-controls span {
+  font-weight: 600;
+  min-width: 20px;
+  text-align: center;
+}
+
+/* Remove button */
+.cart-item > button {
+  margin-left: auto;
+  padding: 8px 18px;
+  background-color: #ff5252;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cart-item > button:hover {
+  background-color: #e04848;
+}
+
+/* Total summary */
+h3 + h3 {
+  margin-left: 40px;
+}
+
+.checkout-btn {
+  margin: 20px 40px 40px 40px;
+  padding: 15px 40px;
+  font-size: 1.2rem;
+  background-color: #4CAF50;
+  border: none;
+  border-radius: 50px;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-item img {
+    margin-bottom: 10px;
+  }
+
+  .quantity-controls {
+    margin-bottom: 10px;
+  }
+
+  .checkout-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
